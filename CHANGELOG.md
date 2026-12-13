@@ -1,5 +1,9 @@
 # @mosetta/i18n-kit
 
+## 0.0.19
+
+- Align the translation result buffer with the standalone editor build.
+
 ## 0.0.18
 
 - Build and test the language blocks with the published Author SDK.
