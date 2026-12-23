@@ -1,0 +1,34 @@
+{
+  "id": "home",
+  "reference": "@mosetta/editor@0.0.177/page",
+  "pattern": "/",
+  "fallback": "@mosetta/editor@0.0.177/hostFallback",
+  "ssr": true,
+  "meta": {
+    "title": "Mosetta Languages — Internationalization Tile Palette",
+    "description": "Multi-language page strings with per-locale payload delivery, $ref binding, and a customizable language switcher for Mosetta sites."
+  },
+  "settings": {
+    "versions": {
+      "shared": {
+        "react": { "singleton": true },
+        "react-dom": { "singleton": true },
+        "scheduler": { "singleton": true },
+        "@mosetta/di": { "singleton": true },
+        "@mosetta/runtime": { "singleton": true }
+      }
+    }
+  },
+  "children": [
+    {
+      "id": "i18n-showcase",
+      "reference": "@mosetta/i18n-kit@0.0.19/i18nShowcase",
+      "children": [],
+      "settings": {
+        "cabinetOrigin": "https://platform.mosetta.link",
+        "docsOrigin": "https://docs.mosetta.dev",
+        "projectOrigin": "https://i18n-kit.mosetta.link"
+      }
+    }
+  ]
+}
