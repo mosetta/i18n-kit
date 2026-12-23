@@ -14,7 +14,8 @@
       "mosetta:settings": "./tiles/i18n/i18n.settings.ts",
       "default": "./tiles/i18n/i18n.component.tsx"
     },
-    "./languages": "./tiles/languages/languages.component.tsx"
+    "./languages": "./tiles/languages/languages.component.tsx",
+    "./i18nShowcase": "./tiles/i18nShowcase/i18nShowcase.component.tsx"
   },
   "mosetta": {
     "title": "Languages",
